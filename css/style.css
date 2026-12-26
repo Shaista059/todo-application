@@ -128,3 +128,35 @@ footer {
         line-height: 2;
     }
 }
+
+/* Mobile Responsive Improvements */
+@media (max-width: 600px) {
+
+    main {
+        padding: 15px;
+    }
+
+    li {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+    }
+
+    li span {
+        overflow-wrap: anywhere;
+    }
+}
+/* Responsive Design */
+@media (max-width: 600px) {
+    main {
+        padding: 15px;
+    }
+
+    li {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+    }
+}
