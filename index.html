@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My daily tasks</title>
+    <meta charset="URF-8">
+    <meta name="viewport" content="width=device-width initial-scale=1.0">
+    <meta name="description" content="My daily tasks"/>
+    <link rel="stylesheet"href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>My daily tasks</h1>
+        <p>Organize  daily activities</p>
+    </header>
+      <main>
+            <section>
+                <h2>Add new tasks</h2>
+                <form>
+                    <lable for="tasks">Tasks title</lable>
+                    <input type="text" id="tasks" placeholder="Enter your tasks">
+                    <label for="date">Due date</label>
+                    <input type="date" id="date">
+                    <label type="priority">priority</label>
+                    <select id="priority">
+                        <option>Low</option>
+                        <option>Medium</option>
+                        <option>High</option>
+                    </select>
+                    <button type="button">Add tasks</button>
+                </form>
+                <div>
+                    <h2>My tasks</h2>
+                    <button type="button">All</button>
+                    <button type="button">Active</button>
+                    <button type="button">Compleated</button>
+                    <ul>
+                        <li>
+                            <input type="checkbox">
+                            <span>compleate html assignment</span>
+                            <strong>High</strong>
+                            <span>Due :2026-12-27</span>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                        </li>
+
+                        <li>
+                           <input type="checkbox">
+                           <span> Learn CSS</span>
+                           <strong>Medium</strong>
+                           <span>Due :2026-12-28</span>
+                           <button type="button">Edit</button>
+                           <button type="button">Delete</button>
+                        </li>
+
+                        <li>
+                            <input type="checkbox">
+                            <span>Read java script notes</span>
+                            <strong>Low</strong>
+                            <span>Due :2026-12-29</span>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                        </li>
+
+                        <li>
+                            <input type="checkbox">
+                            <span>Practisibg programmig</span>
+                            <strong>High</strong>
+                            <span>Due :2026-12-30</span>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                        </li>
+
+                        <li>
+                           <input type="checkbox">
+                           <span>Rewiew course lectures</span>
+                           <strong>Medium</strong>
+                           <span>Due :2026-12-31</span>
+                           <button type="button">Edit</button>
+                           <button type="button">Delete</button>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+      </main> 
+      <footer>
+        <p>My daily tasks-2026</p>
+      </footer>
+</body>
+</html>
